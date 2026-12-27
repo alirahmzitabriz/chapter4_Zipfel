@@ -1,0 +1,4 @@
+AerospaceKinematics_Chapter04 package
+Version: 1.0
+Created: 2026-12-17
+Scope: Zipfel Chapter 4 kinematics functions and required Chapter 3 rotation-tensor generators.

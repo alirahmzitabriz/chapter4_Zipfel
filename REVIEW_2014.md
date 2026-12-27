@@ -1,0 +1,8 @@
+# Zipfel 2014 source-based correction supplement
+Source: Peter H. Zipfel, Modeling and Simulation of Aerospace Vehicle Dynamics, 3rd ed., AIAA, 2014. Printed pages 99–100 (4.6), 117–118 (4.36–37), 122–123 (4.47), 132–134 (4.64–69), 136 (4.70), 141–142 (4.77–80). Chapter 3 TM convention: (3.14), (3.28).
+
+Critical fix: PDF text extraction drops overbars. For T_CA mapping A components to C, Eq. 4.36 uses T_CA times derivative of its transpose, equivalently -dT_CA*T_CA'. The old code multiplied T_CA*dT_CA, which is not generally skew and gives erroneous derivatives of fixed inertial vectors. Rank-two correction uses K*X+X*K'. Linear velocity and acceleration wrappers inherit the fix. Legacy tests previously repeated the erroneous expression; updated and added independent fixed-vector and fixed-tensor tests. Quaternion/DCM differential consistency also tested by finite differences in the new MATLAB test file.
+
+Eq. 4.6 gives the active rotation R_BI=T_BI', not R_IB. The existing negative-sign passive DCM RHS is retained. Quaternion scalar-first equations agree with (4.77–80); Euler initialization reference is (4.78). Aircraft loader resolves its mesh relative to its own file; new graphics attitude adapter applies the active rotation. Mesh origin is not a verified CG. Added warning for large symmetric angular-velocity residual and corrected derivative approximation metadata.
+
+Scope limitation: targeted source comparison, not a certified exhaustive audit of every Chapter 3 transformation, Appendix D proof, or textbook exercise. MATLAB/Octave unavailable; MATLAB tests supplied but not executed. Graphics not executed. Existing earlier audit is historical; this supplement supersedes its rotational derivative conclusions.

@@ -1,0 +1,16 @@
+# MATLAB editor and autosave files
+*.asv
+*.m~
+*.autosave
+
+# MATLAB / Simulink generated folders and caches
+slprj/
+codegen/
+*.slxc
+
+# Compiled MEX binaries (source files should remain tracked)
+*.mex*
+
+# Operating-system files
+.DS_Store
+Thumbs.db

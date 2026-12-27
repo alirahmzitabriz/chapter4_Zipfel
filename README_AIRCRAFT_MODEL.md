@@ -1,0 +1,2 @@
+# Aircraft model
+Standalone MATLAB R2018b+ package. Run `F4=demoF4Attitude();`. The STL is unchanged. `setF4Attitude(F4,T_BA,positionA)` accepts a passive DCM and optional position in mesh units. Reference axes are fixed; the body mesh rotates by the transpose. The default origin is the bounding-box center, not a measured CG. Mesh scale is unverified. Graphics execution has not been tested in MATLAB.
