@@ -1,4 +1,4 @@
-# Aerospace Dynamics — MATLAB Toolkit (Zipfel Chapters 4)
+# Aerospace Dynamics — MATLAB Toolkit (Zipfel Chapter 4)
 
 A MATLAB educational toolkit for coordinate-frame transformations, rotation representations, rotational kinematics, and attitude propagation. The repository combines the reusable mathematical functions with interactive MATLAB apps and an F-4 Phantom II visualization asset.
 
